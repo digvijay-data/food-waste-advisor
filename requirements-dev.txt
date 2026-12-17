@@ -1,0 +1,8 @@
+-r requirements.txt
+pytest>=8.0
+ruff>=0.5
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29
+# optional, only for scripts/screenshots.py
+playwright>=1.44

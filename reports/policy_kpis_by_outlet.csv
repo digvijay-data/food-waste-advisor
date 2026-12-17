@@ -1,0 +1,13 @@
+outlet_name,policy,portions_prepared,portions_wasted,waste_rate_%,waste_kg,waste_cost_inr,stockout_days_%,fill_rate_%,lost_margin_inr,contribution_inr,co2e_kg
+Corporate Canteen,Chef's rule (current),124436,27106,21.8,4958.0,604841,29.7,92.5,551487,4897173.3,12395.0
+Family Restaurant,Chef's rule (current),149531,32784,21.9,6109.6,770162,25.9,93.6,602845,5988953.4,15274.0
+Cloud Kitchen,Chef's rule (current),97193,21613,22.2,4397.5,663236,24.1,93.6,477902,4883493.2,10993.7
+Hospital Cafeteria,Chef's rule (current),99860,22426,22.5,4137.7,461652,25.7,93.4,388092,3812881.7,10344.3
+Corporate Canteen,AI forecast (mean),99557,9631,9.7,1810.4,224343,46.9,85.5,1043339,4987636.7,4526.0
+Family Restaurant,AI forecast (mean),118559,11638,9.8,2229.9,293521,46.4,85.7,1231097,6092700.7,5574.8
+Cloud Kitchen,AI forecast (mean),77788,8199,10.5,1711.2,251359,45.9,86.2,980331,5006071.9,4278.1
+Hospital Cafeteria,AI forecast (mean),80368,8874,11.0,1678.0,192505,45.6,86.2,769429,3846522.3,4195.1
+Corporate Canteen,AI + newsvendor (recommended),115307,18637,16.2,3437.3,379939,28.0,91.9,599775,5169531.3,8593.2
+Family Restaurant,AI + newsvendor (recommended),137058,21944,16.0,4114.1,482485,27.4,92.2,707956,6299249.2,10285.4
+Cloud Kitchen,AI + newsvendor (recommended),91667,16243,17.7,3194.9,410573,25.8,93.4,551466,5169607.2,7987.3
+Hospital Cafeteria,AI + newsvendor (recommended),94086,16841,17.9,3128.0,323162,25.8,93.1,407770,3989616.5,7820.1

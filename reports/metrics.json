@@ -1,0 +1,147 @@
+{
+  "split": {
+    "train": [
+      "2024-01-15",
+      "2025-06-30"
+    ],
+    "valid": [
+      "2025-07-01",
+      "2025-08-31"
+    ],
+    "test": [
+      "2025-09-01",
+      "2025-12-31"
+    ]
+  },
+  "rows": {
+    "train": 44772,
+    "valid": 5208,
+    "test": 10248
+  },
+  "forecast_accuracy": [
+    {
+      "model": "Naive (same day last week)",
+      "MAE": 14.09,
+      "RMSE": 22.9,
+      "WAPE_%": 36.68,
+      "Bias_%": 0.67
+    },
+    {
+      "model": "Chef's rule (4-week weekday avg)",
+      "MAE": 11.19,
+      "RMSE": 18.01,
+      "WAPE_%": 29.15,
+      "Bias_%": 0.4
+    },
+    {
+      "model": "7-day moving average",
+      "MAE": 14.12,
+      "RMSE": 22.86,
+      "WAPE_%": 36.76,
+      "Bias_%": 0.38
+    },
+    {
+      "model": "Gradient boosting (this project)",
+      "MAE": 9.66,
+      "RMSE": 15.75,
+      "WAPE_%": 25.14,
+      "Bias_%": -3.16
+    }
+  ],
+  "quantile_coverage": {
+    "P50": 0.49346213895394225,
+    "P80": 0.7963505074160812,
+    "P90": 0.8959797033567526,
+    "P95": 0.9484777517564403
+  },
+  "nb_dispersion": {
+    "Beverages": 10.600459104326188,
+    "Breads": 10.795768613726734,
+    "Breakfast": 11.390962134060151,
+    "Curries": 12.488554585890741,
+    "Desserts": 7.584575064146427,
+    "Rice & Biryani": 14.338567401680052,
+    "Snacks": 12.198757860035524
+  },
+  "policy_kpis": [
+    {
+      "policy": "Chef's rule (current)",
+      "portions_prepared": 471020,
+      "portions_wasted": 103929,
+      "waste_rate_%": 22.1,
+      "waste_kg": 19602.8,
+      "waste_cost_inr": 2499891,
+      "stockout_days_%": 26.4,
+      "fill_rate_%": 93.2,
+      "lost_margin_inr": 2020326,
+      "contribution_inr": 19582501.6,
+      "co2e_kg": 49007.0
+    },
+    {
+      "policy": "AI forecast (mean)",
+      "portions_prepared": 376272,
+      "portions_wasted": 38342,
+      "waste_rate_%": 10.2,
+      "waste_kg": 7429.6,
+      "waste_cost_inr": 961728,
+      "stockout_days_%": 46.2,
+      "fill_rate_%": 85.9,
+      "lost_margin_inr": 4024196,
+      "contribution_inr": 19932931.6,
+      "co2e_kg": 18574.0
+    },
+    {
+      "policy": "AI + newsvendor (recommended)",
+      "portions_prepared": 438118,
+      "portions_wasted": 73665,
+      "waste_rate_%": 16.8,
+      "waste_kg": 13874.4,
+      "waste_cost_inr": 1596159,
+      "stockout_days_%": 26.7,
+      "fill_rate_%": 92.6,
+      "lost_margin_inr": 2266967,
+      "contribution_inr": 20628004.2,
+      "co2e_kg": 34686.0
+    }
+  ],
+  "headline": {
+    "test_days": 122,
+    "waste_kg_reduction_%": 29.2,
+    "waste_cost_reduction_%": 36.2,
+    "stockout_days_change_pp": 0.3,
+    "contribution_uplift_inr": 1045503,
+    "contribution_uplift_%": 5.3,
+    "annualised_uplift_per_outlet_inr": 781985,
+    "co2e_avoided_kg": 14321
+  },
+  "feature_importance_mae": {
+    "same_dow_mean_4w": 10.192,
+    "roll_mean_28": 3.524,
+    "outlet_id": 1.58,
+    "item_id": 1.38,
+    "day_of_week": 1.108,
+    "is_public_holiday": 0.356,
+    "roll_mean_7": 0.234,
+    "is_promo": 0.219,
+    "lag_1": 0.112,
+    "rain_mm": 0.096,
+    "lag_14": 0.093,
+    "stockout_rate_28": 0.086,
+    "roll_std_7": 0.055,
+    "temp_c": 0.054,
+    "is_festival": 0.032,
+    "is_festival_eve": 0.027,
+    "is_navratri": 0.025,
+    "day_of_month": 0.023,
+    "category": 0.016,
+    "menu_price_inr": 0.008,
+    "is_veg": 0.006,
+    "month": 0.003,
+    "is_weekend": 0.0,
+    "outlet_type": 0.0,
+    "is_rainy": 0.0,
+    "carryover_allowed": 0.0,
+    "shelf_life_hrs": -0.002,
+    "lag_7": -0.015
+  }
+}

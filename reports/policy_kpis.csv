@@ -1,0 +1,4 @@
+policy,portions_prepared,portions_wasted,waste_rate_%,waste_kg,waste_cost_inr,stockout_days_%,fill_rate_%,lost_margin_inr,contribution_inr,co2e_kg
+Chef's rule (current),471020,103929,22.1,19602.8,2499891,26.4,93.2,2020326,19582501.6,49007.0
+AI forecast (mean),376272,38342,10.2,7429.6,961728,46.2,85.9,4024196,19932931.6,18574.0
+AI + newsvendor (recommended),438118,73665,16.8,13874.4,1596159,26.7,92.6,2266967,20628004.2,34686.0
