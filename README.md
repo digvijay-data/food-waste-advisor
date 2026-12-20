@@ -5,6 +5,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-HistGradientBoosting-orange)
 ![Streamlit](https://img.shields.io/badge/app-Streamlit-red)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![Live demo](https://img.shields.io/badge/live%20demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](#live-demo)
 
 **Tells a commercial kitchen how much of each dish to cook tomorrow, and shows where its food waste comes from.**
 
@@ -13,20 +14,33 @@ Restaurants, canteens and cloud kitchens in India routinely throw away a fifth o
 > **Result on 4 months of unseen data (4 outlets, 23 dishes):**
 > **29 % less food wasted** (5.7 tonnes) · **36 % less food cost wasted** · **same sell-out rate** · **+5.3 % contribution margin** (about ₹7.8 lakh per outlet per year) · **14 t CO₂e avoided**
 
-![App screenshot: tomorrow's prep plan](docs/screenshots/prep_plan.png)
+![Demo: prep plan, what-if, waste insights, policy simulator](docs/demo.gif)
 
 ---
 
 ## Contents
+- [The business problem](#the-business-problem)
 - [What it does](#what-it-does)
-- [Demo app](#demo-app)
-- [How it works](#how-it-works)
+- [Demo app](#demo-app) · [Live demo](#live-demo)
+- [How it works](#how-it-works) · [Architecture](#architecture)
 - [Results](#results)
 - [Data](#data)
 - [Quick start](#quick-start)
 - [Using your own data](#using-your-own-data)
 - [Project structure](#project-structure)
 - [Limitations and next steps](#limitations-and-next-steps)
+- [Tech stack](#tech-stack)
+
+## The business problem
+
+Every evening a head chef decides how much of each dish to cook tomorrow, usually by gut feel or "last week plus a buffer". Get it wrong one way and food goes in the bin; get it wrong the other way and customers hear "sorry, biryani khatam ho gaya".
+
+- **Money:** in this 4-outlet business, about **22 % of cooked food is thrown away**: roughly ₹70 lakh of food cost a year.
+- **Lost sales:** dishes still **sell out on about 1 in 4 days**, so simply cooking less is not the answer.
+- **Food safety:** cooked rice, curries and dairy sweets have short safe holding times, so leftovers can't just be kept.
+- **Sustainability:** food waste is a growing ESG and brand issue, and every kg of cooked food wasted is about 2.5 kg CO₂e.
+
+**Who it's for:** restaurant chains, cloud kitchens, corporate and college canteens, hospital cafeterias, caterers and hotel kitchens.
 
 ## What it does
 
@@ -58,7 +72,21 @@ streamlit run app/streamlit_app.py
 
 ![Action plan](docs/screenshots/action_plan.png)
 
+## Live demo
+
+The app is ready for **Streamlit Community Cloud** (free). The dataset ships with the repo, and the model trains itself on first launch (about 10 seconds), so there is nothing else to upload.
+
+1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub and click **Create app**.
+2. Repository `digvijay-data/food-waste-advisor`, branch `main`, main file `app/streamlit_app.py`.
+3. Under *Advanced settings* choose **Python 3.12**, then **Deploy**.
+
+Once it is live, paste the app URL into the **Live demo** badge at the top of this README.
+
 ## How it works
+
+### Architecture
+
+**Data and decision flow**
 
 ```mermaid
 flowchart LR
@@ -70,6 +98,32 @@ flowchart LR
     E --> F[Newsvendor rule<br/>cost of too few vs too many]
     F --> G[Prep plan + waste<br/>reduction actions]
 ```
+
+**Code modules: offline training vs the live app**
+
+```mermaid
+flowchart TB
+    subgraph Offline["Offline pipeline: scripts/train.py"]
+        D1[data.py<br/>sales log generator / loader] --> D2[features.py<br/>leakage-safe features]
+        D2 --> D3[model.py<br/>Poisson GBM + NB dispersion]
+        D3 --> D4[(models/demand_model.joblib)]
+        D3 --> D5[advisor.py<br/>policy simulation]
+        D5 --> D6[(reports/metrics.json<br/>reports/figures/*.png)]
+    end
+    subgraph Online["Streamlit app: app/streamlit_app.py"]
+        U[Kitchen manager<br/>picks outlet, date, what-if] --> A1[Prep plan<br/>newsvendor quantities]
+        U --> A2[Waste insights<br/>+ action plan]
+        U --> A3[Policy simulator]
+        U --> A4[Model performance]
+    end
+    D4 --> A1
+    D4 --> A3
+    D6 --> A4
+    S[simulation.py<br/>FIFO kitchen inventory] -.-> D1
+    S -.-> D5
+```
+
+### Step by step
 
 **1. Sales are not demand.** When biryani sells out at 2 pm, the POS records fewer sales than customers wanted. Training on raw sales makes the model under-forecast, which causes more sell-outs, which lowers recorded sales further. The pipeline uses the **sold-out time** to estimate the missed demand (on sale for 9 of 14 hours means demand was about sales × 14/9).
 
@@ -126,7 +180,7 @@ Full analysis: [`notebooks/01_eda_and_modelling.ipynb`](notebooks/01_eda_and_mod
 
 ## Data
 
-Kitchen-level production and waste logs are almost never public, so this project ships a **documented synthetic dataset** ([`data/kitchen_sales.csv.gz`](data/kitchen_sales.csv.gz), 61,404 rows: 4 outlets × 23 dishes × 2 years). It is generated by [`src/foodwaste/data.py`](src/foodwaste/data.py) from explicit, realistic assumptions:
+Kitchen-level production and waste logs are almost never public, so this project ships a **documented synthetic dataset** ([`data/kitchen_sales.csv.gz`](data/kitchen_sales.csv.gz), 61,404 rows: 4 outlets × 23 dishes × 2 years). A one-week, one-outlet extract is in [`data/sample_kitchen_sales.csv`](data/sample_kitchen_sales.csv) for a quick look in Excel or GitHub's table view. The data is generated by [`src/foodwaste/data.py`](src/foodwaste/data.py) from explicit, realistic assumptions:
 
 - **Outlets with different rhythms:** a Bengaluru corporate canteen (weekday-heavy, near-empty on holidays), a Pune family restaurant (weekend peaks), a Gurugram cloud kitchen (rain *boosts* delivery orders) and a Hyderabad hospital cafeteria (steady).
 - **Indian calendar:** 2024 to 2025 public holidays and festivals, festival-eve sweet buying, and Navratri.
@@ -158,6 +212,8 @@ make test       # 25 unit tests
 make app        # open http://localhost:8501
 ```
 
+**What you should see:** `make train` prints the accuracy table and the policy KPIs above, `make test` ends with `25 passed`, and the app opens on tomorrow's prep plan for the Pune restaurant. To refresh the README visuals, run `python scripts/screenshots.py` and `python scripts/demo_gif.py` while the app is running.
+
 No `make`? Run `python scripts/train.py`, `pytest -q` and `streamlit run app/streamlit_app.py` directly. The app trains the model on first launch if `models/` is empty.
 
 ## Using your own data
@@ -172,7 +228,10 @@ No `make`? Run `python scripts/train.py`, `pytest -q` and `streamlit run app/str
 ```
 food-waste-advisor/
 ├── app/streamlit_app.py          # interactive dashboard (4 tabs)
-├── data/kitchen_sales.csv.gz     # synthetic 2-year sales log (61k rows)
+├── data/
+│   ├── kitchen_sales.csv.gz      # synthetic 2-year sales log (61k rows)
+│   └── sample_kitchen_sales.csv  # one-week extract for a quick look
+├── docs/                         # demo.gif and app screenshots
 ├── notebooks/01_eda_and_modelling.ipynb
 ├── reports/
 │   ├── metrics.json              # accuracy, calibration, policy KPIs
@@ -180,7 +239,8 @@ food-waste-advisor/
 │   └── figures/                  # all charts used in this README
 ├── scripts/
 │   ├── train.py                  # end-to-end pipeline
-│   └── screenshots.py            # regenerates docs/screenshots
+│   ├── screenshots.py            # regenerates docs/screenshots
+│   └── demo_gif.py               # regenerates docs/demo.gif
 ├── src/foodwaste/
 │   ├── config.py                 # menu, outlets, Indian calendar, cost constants
 │   ├── data.py                   # synthetic data generator
@@ -201,7 +261,15 @@ food-waste-advisor/
 
 ## Tech stack
 
-Python · pandas · NumPy · SciPy · scikit-learn · Matplotlib · Altair · Streamlit · pytest · Ruff · GitHub Actions
+| Layer | Tools | Used for |
+|---|---|---|
+| Data | pandas, NumPy | Sales log, feature engineering, simulation |
+| Machine learning | scikit-learn (`HistGradientBoostingRegressor`) | Next-day demand forecast with Poisson loss |
+| Statistics and OR | SciPy (negative binomial) | Forecast uncertainty and newsvendor optimisation |
+| Visualisation | Matplotlib, Altair | Report figures and interactive app charts |
+| App | Streamlit | 4-tab dashboard with what-if planning |
+| Quality | pytest (25 tests), Ruff, GitHub Actions | Mass balance, leakage, calibration and impact tests on every push |
+| Domain | Food technology | Shelf life, hot-holding limits, safe reuse and donation guidance |
 
 ## About
 

@@ -1,0 +1,155 @@
+date,is_public_holiday,event_name,is_festival,is_navratri,is_festival_eve,day_of_week,temp_c,rain_mm,outlet_id,outlet_name,outlet_type,city,item_id,item_name,category,is_veg,shelf_life_hrs,carryover_allowed,unit_cost_inr,menu_price_inr,portion_kg,is_promo,opening_stock,prepared_qty,sold_qty,wasted_qty,stockout,hours_on_sale,true_demand,demand_est,waste_kg,waste_cost_inr
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,BEV01,Masala Chai,Beverages,1,2,0,6,25,0.15,0,0,263,135,128,0,14.0,135,135.0,19.2,768
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,BEV02,Cold Coffee,Beverages,1,6,0,20,90,0.25,0,0,19,19,0,1,9.68,29,27.5,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,BEV03,Fresh Lime Soda,Beverages,1,4,0,8,60,0.3,0,0,25,12,13,0,14.0,12,12.0,3.9,104
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,BRD01,Tawa Roti (2 pcs),Breads,1,3,0,6,40,0.08,0,0,69,69,0,1,9.74,96,99.2,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,BRK02,Masala Dosa,Breakfast,1,24,1,20,90,0.25,0,0,54,54,0,1,10.36,73,73.0,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,CUR01,Dal Tadka,Curries,1,8,0,18,110,0.2,0,0,43,36,7,0,14.0,36,36.0,1.4,126
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,CUR02,Rajma Masala,Curries,1,8,0,25,130,0.2,0,0,27,23,4,0,14.0,23,23.0,0.8,100
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,CUR03,Chole Masala,Curries,1,8,0,22,120,0.2,0,0,43,43,0,1,8.0,69,75.2,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,CUR04,Paneer Butter Masala,Curries,1,8,0,60,220,0.2,0,0,29,29,0,1,7.94,44,51.1,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,CUR05,Mixed Veg Curry,Curries,1,6,0,25,130,0.2,0,0,18,18,0,0,14.0,18,18.0,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,CUR06,Butter Chicken,Curries,0,8,0,85,280,0.22,0,0,25,25,0,1,13.81,26,25.3,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,CUR07,Fish Curry,Curries,0,6,0,90,260,0.22,0,0,25,9,16,0,14.0,9,9.0,3.52,1440
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,DES01,Gulab Jamun,Desserts,1,48,1,12,60,0.1,0,18,17,35,0,1,12.95,40,37.8,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,DES02,Rasmalai,Desserts,1,24,1,25,90,0.12,0,0,13,13,0,1,10.96,18,16.6,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,DES03,Fruit Salad,Desserts,1,4,0,25,90,0.2,0,0,12,10,2,0,14.0,10,10.0,0.4,50
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,RIC01,Steamed Rice,Rice & Biryani,1,4,0,15,60,0.2,0,0,64,58,6,0,14.0,58,58.0,1.2,90
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,RIC02,Veg Biryani,Rice & Biryani,1,6,0,45,160,0.3,0,0,37,14,23,0,14.0,14,14.0,6.9,1035
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,RIC03,Chicken Biryani,Rice & Biryani,0,6,0,75,240,0.35,0,0,57,57,0,1,11.62,61,68.7,0.0,0
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,RIC04,Curd Rice,Rice & Biryani,1,4,0,20,80,0.25,0,0,17,10,7,0,14.0,10,10.0,1.75,140
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,SNK01,Samosa,Snacks,1,6,0,8,25,0.08,0,0,79,36,43,0,14.0,36,36.0,3.44,344
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,SNK02,Veg Sandwich,Snacks,1,6,0,18,70,0.15,0,0,25,13,12,0,14.0,13,13.0,1.8,216
+2025-12-15,0,,0,0,0,0,21.0,3.1,OUT2,Family Restaurant,Restaurant,Pune,SNK03,Tomato Soup,Snacks,1,8,0,15,90,0.25,0,0,40,23,17,0,14.0,23,23.0,4.25,255
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV01,Masala Chai,Beverages,1,2,0,6,25,0.15,0,0,172,85,87,0,14.0,85,85.0,13.05,522
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV02,Cold Coffee,Beverages,1,6,0,20,90,0.25,0,0,18,9,9,0,14.0,9,9.0,2.25,180
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV03,Fresh Lime Soda,Beverages,1,4,0,8,60,0.3,0,0,17,9,8,0,14.0,9,9.0,2.4,64
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRD01,Tawa Roti (2 pcs),Breads,1,3,0,6,40,0.08,0,0,84,84,0,1,10.0,133,117.6,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRK02,Masala Dosa,Breakfast,1,24,1,20,90,0.25,0,0,50,29,0,0,14.0,29,29.0,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR01,Dal Tadka,Curries,1,8,0,18,110,0.2,0,0,49,30,19,0,14.0,30,30.0,3.8,342
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR02,Rajma Masala,Curries,1,8,0,25,130,0.2,0,0,43,38,5,0,14.0,38,38.0,1.0,125
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR03,Chole Masala,Curries,1,8,0,22,120,0.2,0,0,44,26,18,0,14.0,26,26.0,3.6,396
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR04,Paneer Butter Masala,Curries,1,8,0,60,220,0.2,0,0,39,20,19,0,14.0,20,20.0,3.8,1140
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR05,Mixed Veg Curry,Curries,1,6,0,25,130,0.2,0,0,27,27,0,0,14.0,27,27.0,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR06,Butter Chicken,Curries,0,8,0,85,280,0.22,0,0,23,23,0,1,10.97,32,29.4,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR07,Fish Curry,Curries,0,6,0,90,260,0.22,0,0,15,15,0,1,10.51,19,20.0,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES01,Gulab Jamun,Desserts,1,48,1,12,60,0.1,0,0,25,25,0,1,12.24,31,28.6,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES02,Rasmalai,Desserts,1,24,1,25,90,0.12,0,0,12,4,0,0,14.0,4,4.0,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES03,Fruit Salad,Desserts,1,4,0,25,90,0.2,0,0,8,8,0,1,10.15,10,11.0,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC01,Steamed Rice,Rice & Biryani,1,4,0,15,60,0.2,0,0,62,41,21,0,14.0,41,41.0,4.2,315
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC02,Veg Biryani,Rice & Biryani,1,6,0,45,160,0.3,0,0,39,16,23,0,14.0,16,16.0,6.9,1035
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC03,Chicken Biryani,Rice & Biryani,0,6,0,75,240,0.35,0,0,57,48,9,0,14.0,48,48.0,3.15,675
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC04,Curd Rice,Rice & Biryani,1,4,0,20,80,0.25,0,0,8,8,0,1,5.2,20,21.5,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK01,Samosa,Snacks,1,6,0,8,25,0.08,0,0,55,34,21,0,14.0,34,34.0,1.68,168
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK02,Veg Sandwich,Snacks,1,6,0,18,70,0.15,0,0,20,20,0,1,12.62,22,22.2,0.0,0
+2025-12-16,0,,0,0,0,1,22.7,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK03,Tomato Soup,Snacks,1,8,0,15,90,0.25,0,0,32,16,16,0,14.0,16,16.0,4.0,240
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV01,Masala Chai,Beverages,1,2,0,6,25,0.15,0,0,161,104,57,0,14.0,104,104.0,8.55,342
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV02,Cold Coffee,Beverages,1,6,0,20,90,0.25,0,0,26,26,0,0,14.0,26,26.0,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV03,Fresh Lime Soda,Beverages,1,4,0,8,60,0.3,0,0,28,11,17,0,14.0,11,11.0,5.1,136
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRD01,Tawa Roti (2 pcs),Breads,1,3,0,6,40,0.08,0,0,94,83,11,0,14.0,83,83.0,0.88,66
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRK02,Masala Dosa,Breakfast,1,24,1,20,90,0.25,0,21,30,51,0,1,14.0,52,51.0,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR01,Dal Tadka,Curries,1,8,0,18,110,0.2,0,0,40,40,0,1,12.69,46,44.1,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR02,Rajma Masala,Curries,1,8,0,25,130,0.2,0,0,37,33,4,0,14.0,33,33.0,0.8,100
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR03,Chole Masala,Curries,1,8,0,22,120,0.2,0,0,42,26,16,0,14.0,26,26.0,3.2,352
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR04,Paneer Butter Masala,Curries,1,8,0,60,220,0.2,0,0,38,33,5,0,14.0,33,33.0,1.0,300
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR05,Mixed Veg Curry,Curries,1,6,0,25,130,0.2,0,0,24,24,0,0,14.0,24,24.0,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR06,Butter Chicken,Curries,0,8,0,85,280,0.22,0,0,28,20,8,0,14.0,20,20.0,1.76,680
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR07,Fish Curry,Curries,0,6,0,90,260,0.22,0,0,15,7,8,0,14.0,7,7.0,1.76,720
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES01,Gulab Jamun,Desserts,1,48,1,12,60,0.1,0,0,46,29,0,0,14.0,29,29.0,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES02,Rasmalai,Desserts,1,24,1,25,90,0.12,0,8,7,15,0,1,10.68,17,19.7,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES03,Fruit Salad,Desserts,1,4,0,25,90,0.2,0,0,14,12,2,0,14.0,12,12.0,0.4,50
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC01,Steamed Rice,Rice & Biryani,1,4,0,15,60,0.2,0,0,64,64,0,1,11.88,77,75.4,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC02,Veg Biryani,Rice & Biryani,1,6,0,45,160,0.3,0,0,38,29,9,0,14.0,29,29.0,2.7,405
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC03,Chicken Biryani,Rice & Biryani,0,6,0,75,240,0.35,0,0,56,43,13,0,14.0,43,43.0,4.55,975
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC04,Curd Rice,Rice & Biryani,1,4,0,20,80,0.25,0,0,16,9,7,0,14.0,9,9.0,1.75,140
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK01,Samosa,Snacks,1,6,0,8,25,0.08,0,0,70,44,26,0,14.0,44,44.0,2.08,208
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK02,Veg Sandwich,Snacks,1,6,0,18,70,0.15,0,0,22,22,0,0,14.0,22,22.0,0.0,0
+2025-12-17,0,,0,0,0,2,23.8,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK03,Tomato Soup,Snacks,1,8,0,15,90,0.25,0,0,24,14,10,0,14.0,14,14.0,2.5,150
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV01,Masala Chai,Beverages,1,2,0,6,25,0.15,0,0,217,186,31,0,14.0,186,186.0,4.65,186
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV02,Cold Coffee,Beverages,1,6,0,20,90,0.25,0,0,26,13,13,0,14.0,13,13.0,3.25,260
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV03,Fresh Lime Soda,Beverages,1,4,0,8,60,0.3,0,0,20,20,0,1,11.13,27,25.2,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRD01,Tawa Roti (2 pcs),Breads,1,3,0,6,40,0.08,1,0,103,103,0,1,13.73,109,105.0,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRK02,Masala Dosa,Breakfast,1,24,1,20,90,0.25,0,0,60,39,0,0,14.0,39,39.0,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR01,Dal Tadka,Curries,1,8,0,18,110,0.2,0,0,45,45,0,1,10.88,55,57.9,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR02,Rajma Masala,Curries,1,8,0,25,130,0.2,0,0,30,30,0,1,9.78,40,42.9,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR03,Chole Masala,Curries,1,8,0,22,120,0.2,0,0,39,38,1,0,14.0,38,38.0,0.2,22
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR04,Paneer Butter Masala,Curries,1,8,0,60,220,0.2,0,0,42,42,0,0,14.0,42,42.0,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR05,Mixed Veg Curry,Curries,1,6,0,25,130,0.2,0,0,22,22,0,1,13.6,24,22.6,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR06,Butter Chicken,Curries,0,8,0,85,280,0.22,0,0,24,24,0,1,11.73,27,28.6,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR07,Fish Curry,Curries,0,6,0,90,260,0.22,0,0,13,13,0,1,10.95,20,16.6,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES01,Gulab Jamun,Desserts,1,48,1,12,60,0.1,0,17,21,32,0,0,14.0,32,32.0,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES02,Rasmalai,Desserts,1,24,1,25,90,0.12,0,0,15,15,0,1,10.64,20,19.7,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES03,Fruit Salad,Desserts,1,4,0,25,90,0.2,0,0,9,9,0,1,10.37,10,12.2,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC01,Steamed Rice,Rice & Biryani,1,4,0,15,60,0.2,0,0,76,53,23,0,14.0,53,53.0,4.6,345
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC02,Veg Biryani,Rice & Biryani,1,6,0,45,160,0.3,0,0,38,38,0,1,11.28,44,47.2,0.0,0
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC03,Chicken Biryani,Rice & Biryani,0,6,0,75,240,0.35,0,0,57,55,2,0,14.0,55,55.0,0.7,150
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC04,Curd Rice,Rice & Biryani,1,4,0,20,80,0.25,0,0,19,10,9,0,14.0,10,10.0,2.25,180
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK01,Samosa,Snacks,1,6,0,8,25,0.08,0,0,68,63,5,0,14.0,63,63.0,0.4,40
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK02,Veg Sandwich,Snacks,1,6,0,18,70,0.15,0,0,25,20,5,0,14.0,20,20.0,0.75,90
+2025-12-18,0,,0,0,0,3,22.3,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK03,Tomato Soup,Snacks,1,8,0,15,90,0.25,0,0,42,33,9,0,14.0,33,33.0,2.25,135
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV01,Masala Chai,Beverages,1,2,0,6,25,0.15,0,0,296,291,5,0,14.0,291,291.0,0.75,30
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV02,Cold Coffee,Beverages,1,6,0,20,90,0.25,0,0,30,26,4,0,14.0,26,26.0,1.0,80
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV03,Fresh Lime Soda,Beverages,1,4,0,8,60,0.3,0,0,20,18,2,0,14.0,18,18.0,0.6,16
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRD01,Tawa Roti (2 pcs),Breads,1,3,0,6,40,0.08,0,0,106,71,35,0,14.0,71,71.0,2.8,210
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRK02,Masala Dosa,Breakfast,1,24,1,20,90,0.25,0,21,44,45,0,0,14.0,45,45.0,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR01,Dal Tadka,Curries,1,8,0,18,110,0.2,0,0,33,33,0,1,8.66,53,53.3,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR02,Rajma Masala,Curries,1,8,0,25,130,0.2,0,0,56,56,0,1,9.32,86,84.1,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR03,Chole Masala,Curries,1,8,0,22,120,0.2,0,0,52,52,0,1,11.85,64,61.4,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR04,Paneer Butter Masala,Curries,1,8,0,60,220,0.2,0,0,49,35,14,0,14.0,35,35.0,2.8,840
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR05,Mixed Veg Curry,Curries,1,6,0,25,130,0.2,0,0,20,20,0,1,7.45,43,37.6,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR06,Butter Chicken,Curries,0,8,0,85,280,0.22,0,0,41,29,12,0,14.0,29,29.0,2.64,1020
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR07,Fish Curry,Curries,0,6,0,90,260,0.22,0,0,27,18,9,0,14.0,18,18.0,1.98,810
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES01,Gulab Jamun,Desserts,1,48,1,12,60,0.1,0,6,66,47,0,0,14.0,47,47.0,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES02,Rasmalai,Desserts,1,24,1,25,90,0.12,0,0,18,18,0,0,14.0,18,18.0,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES03,Fruit Salad,Desserts,1,4,0,25,90,0.2,0,0,9,9,0,1,7.03,17,17.9,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC01,Steamed Rice,Rice & Biryani,1,4,0,15,60,0.2,0,0,71,71,0,1,11.69,86,85.0,0.0,0
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC02,Veg Biryani,Rice & Biryani,1,6,0,45,160,0.3,0,0,66,58,8,0,14.0,58,58.0,2.4,360
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC03,Chicken Biryani,Rice & Biryani,0,6,0,75,240,0.35,0,0,78,58,20,0,14.0,58,58.0,7.0,1500
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC04,Curd Rice,Rice & Biryani,1,4,0,20,80,0.25,0,0,18,14,4,0,14.0,14,14.0,1.0,80
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK01,Samosa,Snacks,1,6,0,8,25,0.08,0,0,99,88,11,0,14.0,88,88.0,0.88,88
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK02,Veg Sandwich,Snacks,1,6,0,18,70,0.15,0,0,20,13,7,0,14.0,13,13.0,1.05,126
+2025-12-19,0,,0,0,0,4,20.9,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK03,Tomato Soup,Snacks,1,8,0,15,90,0.25,0,0,45,45,0,1,10.43,59,60.4,0.0,0
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV01,Masala Chai,Beverages,1,2,0,6,25,0.15,0,0,295,295,0,1,10.35,353,399.0,0.0,0
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV02,Cold Coffee,Beverages,1,6,0,20,90,0.25,0,0,45,19,26,0,14.0,19,19.0,6.5,520
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV03,Fresh Lime Soda,Beverages,1,4,0,8,60,0.3,0,0,35,35,0,1,13.06,37,37.5,0.0,0
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRD01,Tawa Roti (2 pcs),Breads,1,3,0,6,40,0.08,0,0,138,89,49,0,14.0,89,89.0,3.92,294
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRK02,Masala Dosa,Breakfast,1,24,1,20,90,0.25,0,20,103,60,0,0,14.0,60,60.0,0.0,0
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR01,Dal Tadka,Curries,1,8,0,18,110,0.2,0,0,59,20,39,0,14.0,20,20.0,7.8,702
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR02,Rajma Masala,Curries,1,8,0,25,130,0.2,0,0,70,63,7,0,14.0,63,63.0,1.4,175
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR03,Chole Masala,Curries,1,8,0,22,120,0.2,0,0,73,73,0,1,10.15,91,100.7,0.0,0
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR04,Paneer Butter Masala,Curries,1,8,0,60,220,0.2,0,0,60,45,15,0,14.0,45,45.0,3.0,900
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR05,Mixed Veg Curry,Curries,1,6,0,25,130,0.2,0,0,46,26,20,0,14.0,26,26.0,4.0,500
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR06,Butter Chicken,Curries,0,8,0,85,280,0.22,0,0,46,41,5,0,14.0,41,41.0,1.1,425
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR07,Fish Curry,Curries,0,6,0,90,260,0.22,0,0,37,15,22,0,14.0,15,15.0,4.84,1980
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES01,Gulab Jamun,Desserts,1,48,1,12,60,0.1,0,25,57,58,0,0,14.0,58,58.0,0.0,0
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES02,Rasmalai,Desserts,1,24,1,25,90,0.12,0,0,29,22,0,0,14.0,22,22.0,0.0,0
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES03,Fruit Salad,Desserts,1,4,0,25,90,0.2,0,0,21,14,7,0,14.0,14,14.0,1.4,175
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC01,Steamed Rice,Rice & Biryani,1,4,0,15,60,0.2,0,0,117,98,19,0,14.0,98,98.0,3.8,285
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC02,Veg Biryani,Rice & Biryani,1,6,0,45,160,0.3,0,0,89,86,3,0,14.0,86,86.0,0.9,135
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC03,Chicken Biryani,Rice & Biryani,0,6,0,75,240,0.35,0,0,101,66,35,0,14.0,66,66.0,12.25,2625
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC04,Curd Rice,Rice & Biryani,1,4,0,20,80,0.25,0,0,37,21,16,0,14.0,21,21.0,4.0,320
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK01,Samosa,Snacks,1,6,0,8,25,0.08,0,0,150,139,11,0,14.0,139,139.0,0.88,88
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK02,Veg Sandwich,Snacks,1,6,0,18,70,0.15,0,0,38,26,12,0,14.0,26,26.0,1.8,216
+2025-12-20,0,,0,0,0,5,21.2,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK03,Tomato Soup,Snacks,1,8,0,15,90,0.25,0,0,47,47,0,1,11.74,58,56.0,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV01,Masala Chai,Beverages,1,2,0,6,25,0.15,0,0,420,291,129,0,14.0,291,291.0,19.35,774
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV02,Cold Coffee,Beverages,1,6,0,20,90,0.25,0,0,54,54,0,1,10.58,66,71.5,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,BEV03,Fresh Lime Soda,Beverages,1,4,0,8,60,0.3,0,0,37,24,13,0,14.0,24,24.0,3.9,104
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRD01,Tawa Roti (2 pcs),Breads,1,3,0,6,40,0.08,0,0,162,162,0,1,9.47,222,239.5,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,BRK02,Masala Dosa,Breakfast,1,24,1,20,90,0.25,0,63,63,74,0,0,14.0,74,74.0,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR01,Dal Tadka,Curries,1,8,0,18,110,0.2,0,0,85,42,43,0,14.0,42,42.0,8.6,774
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR02,Rajma Masala,Curries,1,8,0,25,130,0.2,0,0,88,71,17,0,14.0,71,71.0,3.4,425
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR03,Chole Masala,Curries,1,8,0,22,120,0.2,0,0,78,51,27,0,14.0,51,51.0,5.4,594
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR04,Paneer Butter Masala,Curries,1,8,0,60,220,0.2,0,0,55,44,11,0,14.0,44,44.0,2.2,660
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR05,Mixed Veg Curry,Curries,1,6,0,25,130,0.2,0,0,43,43,0,0,14.0,43,43.0,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR06,Butter Chicken,Curries,0,8,0,85,280,0.22,0,0,46,34,12,0,14.0,34,34.0,2.64,1020
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,CUR07,Fish Curry,Curries,0,6,0,90,260,0.22,0,0,32,23,9,0,14.0,23,23.0,1.98,810
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES01,Gulab Jamun,Desserts,1,48,1,12,60,0.1,0,24,55,79,0,1,10.66,112,103.8,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES02,Rasmalai,Desserts,1,24,1,25,90,0.12,0,7,30,15,0,0,14.0,15,15.0,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,DES03,Fruit Salad,Desserts,1,4,0,25,90,0.2,0,0,24,16,8,0,14.0,16,16.0,1.6,200
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC01,Steamed Rice,Rice & Biryani,1,4,0,15,60,0.2,0,0,89,89,0,1,8.45,138,147.5,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC02,Veg Biryani,Rice & Biryani,1,6,0,45,160,0.3,0,0,77,34,43,0,14.0,34,34.0,12.9,1935
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC03,Chicken Biryani,Rice & Biryani,0,6,0,75,240,0.35,0,0,84,84,0,1,13.82,98,85.1,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,RIC04,Curd Rice,Rice & Biryani,1,4,0,20,80,0.25,0,0,26,26,0,1,9.29,43,39.2,0.0,0
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK01,Samosa,Snacks,1,6,0,8,25,0.08,1,0,171,131,40,0,14.0,131,131.0,3.2,320
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK02,Veg Sandwich,Snacks,1,6,0,18,70,0.15,0,0,35,22,13,0,14.0,22,22.0,1.95,234
+2025-12-21,0,,0,0,0,6,20.1,0.0,OUT2,Family Restaurant,Restaurant,Pune,SNK03,Tomato Soup,Snacks,1,8,0,15,90,0.25,0,0,67,67,0,1,11.76,84,79.8,0.0,0
