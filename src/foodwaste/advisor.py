@@ -211,7 +211,7 @@ def recommendations(profile_row: pd.Series) -> list[str]:
         tips.append(f"Short hot-holding life ({shelf} h). Cook in smaller, more frequent batches "
                     "rather than one bulk batch.")
     if cat == "Rice & Biryani":
-        tips.append("Surplus plain rice must be cooled and refrigerated within 2 hours; it can then become "
+        tips.append("Surplus cooked rice must be cooled and refrigerated within 2 hours; it can then become "
                     "lemon rice or fried rice the next morning. Never hold cooked rice at room temperature.")
     if cat == "Breads":
         tips.append("Keep dough ready and cook rotis to order during the rush; dough keeps far better than cooked bread.")

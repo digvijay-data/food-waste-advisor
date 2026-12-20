@@ -13,7 +13,7 @@ Restaurants, canteens and cloud kitchens in India routinely throw away a fifth o
 > **Result on 4 months of unseen data (4 outlets, 23 dishes):**
 > **29 % less food wasted** (5.7 tonnes) · **36 % less food cost wasted** · **same sell-out rate** · **+5.3 % contribution margin** (about ₹7.8 lakh per outlet per year) · **14 t CO₂e avoided**
 
-![Policy comparison](reports/figures/policy_comparison.png)
+![App screenshot: tomorrow's prep plan](docs/screenshots/prep_plan.png)
 
 ---
 
@@ -49,6 +49,14 @@ streamlit run app/streamlit_app.py
 | ![Prep plan](docs/screenshots/prep_plan.png) | ![Policy simulator](docs/screenshots/policy_simulator.png) |
 | **Waste insights and action plan** | **Model performance** |
 | ![Waste insights](docs/screenshots/waste_insights.png) | ![Model performance](docs/screenshots/model_performance.png) |
+
+**What-if planning.** Switch on a promotion, a holiday or heavy rain and the whole prep list re-plans instantly:
+
+![What-if planning](docs/screenshots/what_if.png)
+
+**Dish-level action plan.** Each high-waste dish gets practical, food-safety-aware fixes:
+
+![Action plan](docs/screenshots/action_plan.png)
 
 ## How it works
 
@@ -89,6 +97,8 @@ Time-based split: **train** Jan 2024 to Jun 2025 · **calibrate** Jul to Aug 202
 <img src="reports/figures/forecast_vs_actual.png" width="49%"> <img src="reports/figures/feature_importance.png" width="49%">
 
 ### Business impact: same customers, three production policies
+
+![Policy comparison](reports/figures/policy_comparison.png)
 
 The chef's rule is the kitchen's actual historical decision ("average of the last four same weekdays, plus 25 %"). The AI policies decide each evening with only the information available then.
 

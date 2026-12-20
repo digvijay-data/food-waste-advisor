@@ -27,6 +27,27 @@ def main(url: str, chrome: str | None) -> None:
             page.wait_for_timeout(6000)
             page.screenshot(path=OUT / f"{name}.png", full_page=True)
             print("saved", name)
+
+        # Interaction shots: what-if planning and the dish-level action plan.
+        page.get_by_role("tab", name="Prep plan").click()
+        page.wait_for_timeout(2000)
+        page.locator("summary", has_text="What-if").click()
+        page.wait_for_timeout(1000)
+        page.get_by_text("Run a promotion on all dishes").click()
+        page.wait_for_timeout(5000)
+        page.screenshot(path=OUT / "what_if.png", full_page=True)
+        print("saved what_if")
+
+        page.get_by_role("tab", name="Waste insights").click()
+        page.wait_for_timeout(4000)
+        first = page.locator("summary:visible", has_text="wasted").first
+        first.click()
+        page.wait_for_timeout(1500)
+        page.locator("text=Action plan for the biggest waste items").scroll_into_view_if_needed()
+        page.mouse.wheel(0, 200)
+        page.wait_for_timeout(1500)
+        page.screenshot(path=OUT / "action_plan.png")
+        print("saved action_plan")
         browser.close()
 
 
